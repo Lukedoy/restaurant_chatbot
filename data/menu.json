@@ -1,0 +1,6 @@
+[
+  { "name": "Cappuccino", "category": "drink", "tags": ["coffee", "milk"], "price": 3.5 },
+  { "name": "Margherita Pizza", "category": "main", "tags": ["vegetarian"], "price": 8 },
+  { "name": "Tiramisu", "category": "dessert", "tags": ["sweet"], "price": 4.5 },
+  { "name": "Spicy Chicken Wings", "category": "main", "tags": ["spicy"], "price": 7 }
+]

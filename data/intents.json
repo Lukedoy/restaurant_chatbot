@@ -1,0 +1,8 @@
+{
+  "greeting": ["hi", "hello", "hey", "good morning", "hey there"],
+  "ask_menu": ["show me the menu", "what do you have", "what food do you serve"],
+  "order_item": ["I want", "Can I get", "I would like", "order", "add to my order"],
+  "ask_recommendation": ["what do you recommend", "suggest me", "recommend something"],
+  "ask_price": ["how much", "price of", "cost of"],
+  "goodbye": ["bye", "thanks", "see you", "goodbye"]
+}
